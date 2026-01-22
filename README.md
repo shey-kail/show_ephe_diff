@@ -115,6 +115,7 @@ python time_range_comparison.py --start -721-11-20 --end 0000-12-19 --samples 30
 - swisseph
 - numpy
 - execjs
+- pandas
 
 ## 作者
 
@@ -122,4 +123,4 @@ python time_range_comparison.py --start -721-11-20 --end 0000-12-19 --samples 30
 
 ## 许可证
 
-[MIT License]
+由于瑞士星历表（Swiss Ephemeris）使用AGPL3.0许可证，本项目也采用AGPL3.0许可证。
